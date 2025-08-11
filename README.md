@@ -1,7 +1,5 @@
 # Guitar Song Generator
 
-## Getting Started
-
 Follow these steps to download and run the project:
 
 ### 1. Download Forge
